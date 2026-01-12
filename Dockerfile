@@ -1,7 +1,8 @@
+# lets change some stuff up 
 # start from base
 FROM ubuntu:18.04
 
-LABEL maintainer="Prakhar Srivastav <prakhar@prakhar.me>"
+LABEL maintainer=""
 
 # install system-wide deps for python and node
 RUN apt-get -yqq update
